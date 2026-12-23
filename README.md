@@ -93,3 +93,7 @@ Pull models with `ollama pull <model>` before running setup.
 ## License
 
 MIT
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
